@@ -15,7 +15,7 @@ I made [Terminal Kingdom](https://github.com/OrigamiKing3612/Terminal-Kingdom), 
 
 
 ### Currently
-- Building [The Shows App](https://origamisystems.org/shows) ready for production!
+- Building [The Shows App](https://origamisystems.org/shows) and getting it ready for production!
 - Learning Wails 3 and how to securely convert files 
 
 ### What I use
