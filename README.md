@@ -15,11 +15,11 @@ I made [Terminal Kingdom](https://github.com/OrigamiKing3612/Terminal-Kingdom), 
 
 
 ### Currently
-- Making [The House App](https://github.com/OrigamiKing3612/The-House-App-Website) ready for production!
-- Learning Godot 4 for 2D game development
+- Building [The Shows App](https://origamisystems.org/shows) ready for production!
+- Learning Wails 3 and how to securely convert files 
 
 ### What I use
-- Languages: Go, TypeScript, Swift, Vue
+- Languages: Go, TypeScript, Swift, Vue, Astro
 - Tools: Docker, Neovim, Nuxt 4, Godot
 
 ---
